@@ -1,14 +1,5 @@
 [
   {
-    "date": "August 11, 2026",
-    "title": "Collaros Won't Save the Bombers: A Roster Past Its Cap-Busting Prime",
-    "excerpt": "Zach Collaros is back, but Winnipeg's 'snowball' is a cap sheet in crisis. Loyalty to an aging core is the real problem.",
-    "style": "drama",
-    "style_label": "\ud83d\udd25 CFL Insider",
-    "url": "/research/post-2026-08-11.html",
-    "image": null
-  },
-  {
     "date": "August 13, 2026",
     "title": "More Than a Game: The Blue Bombers' Heartbeat in Manitoba",
     "excerpt": "From sellout crowds to youth football, the Blue Bombers are a force for good that unites a province from Winnipeg's core to its far north.",
@@ -448,5 +439,14 @@
     "style_label": "\ud83d\udcdc From the Archives",
     "url": "/research/post-2026-12-01.html",
     "image": "/research/images/post-20261201.webp"
+  },
+  {
+    "date": "December 03, 2026",
+    "title": "In Winnipeg, the Blue Bombers\u2019 Biggest Wins Happen Off the Field",
+    "excerpt": "Bombers\u2019 game days and school visits reach far beyond the scoreboard in Manitoba. Here\u2019s how the club gives back.",
+    "style": "community",
+    "style_label": "\ud83d\udc9a Bomber Community",
+    "url": "/research/post-2026-12-03.html",
+    "image": "/research/images/post-20261203.webp"
   }
 ]
