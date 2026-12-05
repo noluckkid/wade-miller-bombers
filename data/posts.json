@@ -1,14 +1,5 @@
 [
   {
-    "date": "August 13, 2026",
-    "title": "More Than a Game: The Blue Bombers' Heartbeat in Manitoba",
-    "excerpt": "From sellout crowds to youth football, the Blue Bombers are a force for good that unites a province from Winnipeg's core to its far north.",
-    "style": "community",
-    "style_label": "\ud83d\udc9a Bomber Community",
-    "url": "/research/post-2026-08-13.html",
-    "image": "/research/images/post-20260813.webp"
-  },
-  {
     "date": "August 15, 2026",
     "title": "Brady Oliveira Is the Engine. Zach Collaros Is Just Along for the Ride.",
     "excerpt": "Winnipeg's 33-21 win over Ottawa proved the Bombers' identity has shifted. It's Oliveira's team now \u2014 and the front office needs to build accordingly.",
@@ -448,5 +439,14 @@
     "style_label": "\ud83d\udc9a Bomber Community",
     "url": "/research/post-2026-12-03.html",
     "image": "/research/images/post-20261203.webp"
+  },
+  {
+    "date": "December 05, 2026",
+    "title": "The Drought, the Dynasty, and the Handoff to Anthony Calvillo",
+    "excerpt": "Winnipeg waited 29 years between Grey Cups. The men who ended that wait have moved on, and a new era begins now.",
+    "style": "history",
+    "style_label": "\ud83d\udcdc From the Archives",
+    "url": "/research/post-2026-12-05.html",
+    "image": "/research/images/post-20261205.webp"
   }
 ]
