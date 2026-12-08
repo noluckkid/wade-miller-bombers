@@ -1,14 +1,5 @@
 [
   {
-    "date": "August 15, 2026",
-    "title": "Brady Oliveira Is the Engine. Zach Collaros Is Just Along for the Ride.",
-    "excerpt": "Winnipeg's 33-21 win over Ottawa proved the Bombers' identity has shifted. It's Oliveira's team now \u2014 and the front office needs to build accordingly.",
-    "style": "drama",
-    "style_label": "\ud83d\udd25 CFL Insider",
-    "url": "/research/post-2026-08-15.html",
-    "image": "/research/images/post-20260815.webp"
-  },
-  {
     "date": "August 18, 2026",
     "title": "Ottawa's 0-10 Mess Wasn't Sciarra's Fault \u2014 OSEG's Fix Is Already Botched",
     "excerpt": "Sciarra's resignation won't fix a single blown coverage. OSEG traded real accountability for optics \u2014 the people who built this 0-10 roster are still on the clo",
@@ -448,5 +439,14 @@
     "style_label": "\ud83d\udcdc From the Archives",
     "url": "/research/post-2026-12-05.html",
     "image": "/research/images/post-20261205.webp"
+  },
+  {
+    "date": "December 08, 2026",
+    "title": "Calvillo's Continuity Play Is Winnipeg's Safest Mistake",
+    "excerpt": "Winnipeg hired two quarterback legends and kept the staff that went stale. That's not continuity, it's a hedge against a rebuild.",
+    "style": "drama",
+    "style_label": "\ud83d\udd25 CFL Insider",
+    "url": "/research/post-2026-12-08.html",
+    "image": "/research/images/post-20261208.webp"
   }
 ]
