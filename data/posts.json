@@ -1,15 +1,6 @@
 [
   {
     "date": "August 18, 2026",
-    "title": "Ottawa's 0-10 Mess Wasn't Sciarra's Fault \u2014 OSEG's Fix Is Already Botched",
-    "excerpt": "Sciarra's resignation won't fix a single blown coverage. OSEG traded real accountability for optics \u2014 the people who built this 0-10 roster are still on the clo",
-    "style": "drama",
-    "style_label": "\ud83d\udd25 CFL Insider",
-    "url": "/research/post-2026-08-18.html",
-    "image": null
-  },
-  {
-    "date": "August 18, 2026",
     "title": "The Blue Wave Rising: How Winnipeg Turned 29 Years of Pain Into a Dynasty",
     "excerpt": "Trapped in a 29-year drought, the Bombers built a dynasty from the inside out. Here's how Winnipeg changed the CFL.",
     "style": "history",
@@ -448,5 +439,14 @@
     "style_label": "\ud83d\udd25 CFL Insider",
     "url": "/research/post-2026-12-08.html",
     "image": "/research/images/post-20261208.webp"
+  },
+  {
+    "date": "December 10, 2026",
+    "title": "The Loudest Room in Canada: How Bomber Fans Built a Community",
+    "excerpt": "In a metro of 850,000, the Blue Bombers fill a 33,000-seat stadium and players keep choosing to stay. Inside Winnipeg's football habit.",
+    "style": "community",
+    "style_label": "\ud83d\udc9a Bomber Community",
+    "url": "/research/post-2026-12-10.html",
+    "image": "/research/images/post-20261210.webp"
   }
 ]
