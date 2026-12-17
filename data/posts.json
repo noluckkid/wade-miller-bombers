@@ -1,14 +1,5 @@
 [
   {
-    "date": "August 22, 2026",
-    "title": "The Blue Bombers' Dynasty Is a Mirage: Why Winnipeg's Cap Crunch Is the Real Story",
-    "excerpt": "Winnipeg's loss to Edmonton wasn't a fluke\u2014it's the inevitable result of a roster bloated with aging stars. The Bombers' cap mismanagement is about to cost them",
-    "style": "drama",
-    "style_label": "\ud83d\udd25 CFL Insider",
-    "url": "/research/post-2026-08-22.html",
-    "image": "/research/images/post-20260822.webp"
-  },
-  {
     "date": "August 25, 2026",
     "title": "More Than a Game: How the Blue Bombers Unite Winnipeg",
     "excerpt": "From record sellouts to youth football programs, the Winnipeg Blue Bombers are the heartbeat of Manitoba. This is the story of a team that means more than touch",
@@ -448,5 +439,14 @@
     "style_label": "\ud83d\udd25 CFL Insider",
     "url": "/research/post-2026-12-15.html",
     "image": "/research/images/post-20261215.webp"
+  },
+  {
+    "date": "December 17, 2026",
+    "title": "The Heart of Manitoba: How Bomber Fans Turn Game Day Into Community",
+    "excerpt": "Every home game, Princess Auto Stadium turns into Manitoba's biggest block party, and the Bombers keep giving back long after the final whistle.",
+    "style": "community",
+    "style_label": "\ud83d\udc9a Bomber Community",
+    "url": "/research/post-2026-12-17.html",
+    "image": "/research/images/post-20261217.webp"
   }
 ]
